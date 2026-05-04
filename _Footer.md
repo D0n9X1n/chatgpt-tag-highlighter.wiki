@@ -1,0 +1,1 @@
+[ChatGPT Tag Highlighter](https://github.com/D0n9X1n/chatgpt-tag-highlighter) · MIT licensed · No telemetry · [Report an issue](https://github.com/D0n9X1n/chatgpt-tag-highlighter/issues/new/choose) · [Discussions](https://github.com/D0n9X1n/chatgpt-tag-highlighter/discussions)
